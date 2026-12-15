@@ -46,6 +46,8 @@ EOF
 
 ### Option 2 — Build Native Rust Binary (~1.7–1.8 MB)
 
+Requires Rust **1.82+** (the workspace declares `rust-version = "1.82"`). If you use [mise](https://mise.jdx.dev/) to manage Rust, run `mise trust && mise install` inside the repo first, or `mise` will fail with `No version is set for shim: cargo` because the repo ships no `rust-toolchain.toml`.
+
 ```bash
 git clone https://github.com/wrong-nebula/sculta.git
 cd sculta
