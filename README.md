@@ -19,6 +19,15 @@ Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview
 
 ---
 
+## Agent 一键接入
+
+```bash
+npx -y sculta-3d eval --strict --out model.glb
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## Features
 
 - **Declarative `Sculta-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—zero fragile integer vertex indices.
